@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/saishishpadhi692007-netizen/Leetcode/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/saishishpadhi692007-netizen/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/saishishpadhi692007-netizen/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [3983-subsequence-after-one-replacement](https://github.com/saishishpadhi692007-netizen/Leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Greedy
 |  |
 | ------- |
@@ -70,4 +71,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/saishishpadhi692007-netizen/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
+## String
+|  |
+| ------- |
+| [3983-subsequence-after-one-replacement](https://github.com/saishishpadhi692007-netizen/Leetcode/tree/master/3983-subsequence-after-one-replacement) |
 <!---LeetCode Topics End-->
