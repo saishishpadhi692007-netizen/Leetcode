@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/saishishpadhi692007-netizen/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1672-richest-customer-wealth](https://github.com/saishishpadhi692007-netizen/Leetcode/tree/master/1672-richest-customer-wealth) |
 | [1920-build-array-from-permutation](https://github.com/saishishpadhi692007-netizen/Leetcode/tree/master/1920-build-array-from-permutation) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/saishishpadhi692007-netizen/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/saishishpadhi692007-netizen/Leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Hash Table
 |  |
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1672-richest-customer-wealth](https://github.com/saishishpadhi692007-netizen/Leetcode/tree/master/1672-richest-customer-wealth) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/saishishpadhi692007-netizen/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Binary Search
 |  |
 | ------- |
@@ -75,4 +77,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3983-subsequence-after-one-replacement](https://github.com/saishishpadhi692007-netizen/Leetcode/tree/master/3983-subsequence-after-one-replacement) |
+## Dynamic Programming
+|  |
+| ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/saishishpadhi692007-netizen/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 <!---LeetCode Topics End-->
