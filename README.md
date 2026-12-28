@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1920-build-array-from-permutation](https://github.com/saishishpadhi692007-netizen/Leetcode/tree/master/1920-build-array-from-permutation) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/saishishpadhi692007-netizen/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/saishishpadhi692007-netizen/Leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/saishishpadhi692007-netizen/Leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -88,4 +89,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/saishishpadhi692007-netizen/Leetcode/tree/master/0004-median-of-two-sorted-arrays) |
+## Prefix Sum
+|  |
+| ------- |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/saishishpadhi692007-netizen/Leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 <!---LeetCode Topics End-->
