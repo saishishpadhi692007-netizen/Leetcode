@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/saishishpadhi692007-netizen/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1672-richest-customer-wealth](https://github.com/saishishpadhi692007-netizen/Leetcode/tree/master/1672-richest-customer-wealth) |
 | [1920-build-array-from-permutation](https://github.com/saishishpadhi692007-netizen/Leetcode/tree/master/1920-build-array-from-permutation) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/saishishpadhi692007-netizen/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/saishishpadhi692007-netizen/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/saishishpadhi692007-netizen/Leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/saishishpadhi692007-netizen/Leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/saishishpadhi692007-netizen/Leetcode/tree/master/0001-two-sum) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/saishishpadhi692007-netizen/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Linked List
 |  |
 | ------- |
@@ -80,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/saishishpadhi692007-netizen/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3983-subsequence-after-one-replacement](https://github.com/saishishpadhi692007-netizen/Leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
@@ -93,4 +96,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/saishishpadhi692007-netizen/Leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/saishishpadhi692007-netizen/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
